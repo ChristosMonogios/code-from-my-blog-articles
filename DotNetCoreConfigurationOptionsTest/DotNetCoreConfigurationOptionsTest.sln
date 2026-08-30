@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27130.2020
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetCoreConfigurationOptionsTest", "DotNetCoreConfigurationOptionsTest\DotNetCoreConfigurationOptionsTest.csproj", "{DE98101C-3254-42F8-BC68-47617696B9E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetCoreConfigurationWebApiTest", "DotNetCoreConfigurationWebApiTest\DotNetCoreConfigurationWebApiTest.csproj", "{A65D498A-1E3D-4E34-86BB-4018C02718A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE98101C-3254-42F8-BC68-47617696B9E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE98101C-3254-42F8-BC68-47617696B9E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE98101C-3254-42F8-BC68-47617696B9E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE98101C-3254-42F8-BC68-47617696B9E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A65D498A-1E3D-4E34-86BB-4018C02718A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A65D498A-1E3D-4E34-86BB-4018C02718A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A65D498A-1E3D-4E34-86BB-4018C02718A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A65D498A-1E3D-4E34-86BB-4018C02718A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D50D6F7-E2FE-4C11-8ED5-DDF20E166357}
+	EndGlobalSection
+EndGlobal
