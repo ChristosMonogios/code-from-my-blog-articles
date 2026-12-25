@@ -1,2 +1,14 @@
 
 Linked-List-With-TypeScript/tsconfig.json
+
+# Build output, IDE and per-user files for samples that have no .gitignore of their own
+bin/
+obj/
+node_modules/
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+.DS_Store
+Thumbs.db
