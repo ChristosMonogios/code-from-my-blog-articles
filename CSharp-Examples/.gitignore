@@ -133,10 +133,8 @@ publish/
 # Publish Web Output
 *.[Pp]ublish.xml
 *.azurePubxml
-## TODO: Comment the next line if you want to checkin your
-## web deploy settings but do note that will include unencrypted
-## passwords
-#*.pubxml
+## Publish profiles (*.pubxml) are not ignored. They can hold unencrypted
+## connection strings, so check one before committing it.
 
 *.publishproj
 
